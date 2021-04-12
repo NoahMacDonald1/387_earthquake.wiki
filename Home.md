@@ -6,6 +6,8 @@ In this project, I use an Arduino Uno R3 and some analog vibration sensors to de
 [https://youtu.be/SI1GdktkDMc](https://youtu.be/SI1GdktkDMc)
 
 # The Arduino
+![An Elegoo clone of an Arduino R3](https://m.media-amazon.com/images/S/aplus-seller-content-images-us-east-1/ATVPDKIKX0DER/A2WWHQ25ENKVJ1/869c9f69-930f-4356-ab11-b4248f2062da._CR0,0,970,600_PT0_SX970__.jpg)
+
 I used a clone of an Arduino Uno R3, made by [Elegoo](https://www.amazon.com/ELEGOO-Board-ATmega328P-ATMEGA16U2-Compliant/dp/B01EWOE0UU/ref=sr_1_4?dchild=1&keywords=elegoo+uno&qid=1618193304&sr=8-4). It uses the exact same components as a genuine Uno R3 so I had no compatibility issues. I cannot say the same about other copy boards, so tread carefully if you don't plan on using a genuine Arduino.
 ### Pins Used
 The LCD screen used digital pins 13-7, the LEDs used digital pins 4 and 2, and the vibration sensors used analog pins A4 & A5.
@@ -31,6 +33,7 @@ In these instructions, I make the following assumptions: WinAVR installed, can l
 # How to build this project
 My demonstration video doesn't do a good job of showing how this project is built. These instructions should clarify.
 ## The LCD
+![An LCD screen](https://www.makerguides.com/wp-content/uploads/2019/07/16x2-character-lcd-arduino-tutorial.jpg)
 1. Connect the 5V pin and a GND pin from your Arduino to your breadboard.
 2. Connect a 220 Ohm resistor to the 5V and pin 15 of the LCD, a +5V to pin 2 of the LCD, and a +5V to the potentiometer.
 3. Connect GND to pins 1 and 16 of the LCD, and to the potentiometer.
@@ -42,6 +45,7 @@ My demonstration video doesn't do a good job of showing how this project is buil
 3. Connect the shorter pin of the LED to GND.
 4. Repeat these steps for the second, except connect it to digital pin 2.
 ## The Vibration Sensors
+![A piezoelectric vibration sensor](https://www.phippselectronics.com/wp-content/uploads/2020/06/PHI1072022-Ceramic-Analog-Piezo-Vibration-Sensor-Module-01.jpg)
 1. Connect the head of the sensor to the PCB, using the screw-in connectors.
 1. Connect the S pin to Arduino analog pin A4 (or A5 for the second)
 2. Connect the + pins to 5V, and the - pins to GND.
