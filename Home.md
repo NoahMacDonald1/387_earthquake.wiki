@@ -28,7 +28,7 @@ In these instructions, I make the following assumptions: WinAVR installed, can l
 7. Use the following command: py compile_script.py 4
 8. If the sensors give some noisy readings, press firmly until the screen shows a reading of 0.
 
-#How to build this project
+# How to build this project
 My demonstration video doesn't do a good job of showing how this project is built. These instructions should clarify.
 ## The LCD
 1. Connect the 5V pin and a GND pin from your Arduino to your breadboard.
