@@ -53,3 +53,10 @@ My demonstration video doesn't do a good job of showing how this project is buil
 
 # Configuring the Code
 I made the code easy to read, so it's easy if you want to make some light changes. For example, you can easily change the thresholds to toggle the LEDs. You can also easily change the pins the vibration sensors are connected to, provided the pin is still analog. All you do is update what pins they use in the declarations at the top, and the calls of the read_adc function to match. 
+
+# Additional Readings
+I used the following links for help in understanding and configuring the Atmega 328p's ADC.
+
+[https://hekilledmywire.wordpress.com/2011/03/16/using-the-adc-tutorial-part-5/](https://hekilledmywire.wordpress.com/2011/03/16/using-the-adc-tutorial-part-5/)
+
+[http://reefwingrobotics.blogspot.com/2019/09/programming-atmega328p-adc-registers.html](http://reefwingrobotics.blogspot.com/2019/09/programming-atmega328p-adc-registers.html)
